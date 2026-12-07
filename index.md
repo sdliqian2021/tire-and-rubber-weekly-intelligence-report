@@ -12,10 +12,31 @@ nav: intelligence
 <header class="blog-intro">
   <h1>轮胎与橡胶情报</h1>
   <div class="intro-notes">
-    <p>本项目每周整理全球轮胎与橡胶行业的公开来源情报，由 AI 辅助收集并经人工审核。报告按照微笑曲线的五个领域组织：研发与产品开发、材料与供应链、制造、营销与分销、销售与客户服务，并特别关注中国轮胎行业。项目动机、框架和来源策略见<a href="{{ '/zh/about.html' | relative_url }}">关于页面</a>。</p>
-    <p lang="en">Weekly public-source intelligence on the global tire and rubber industry, collected with AI assistance and reviewed by a human.</p>
+    <p>本页首先汇集与轮胎与橡胶行业相关的全部技术随想——我自己的分析与判断，也是本站最重要的部分；随后是每周整理的全球轮胎与橡胶行业公开来源情报，由 AI 辅助收集并经人工审核。报告按照微笑曲线的五个领域组织：研发与产品开发、材料与供应链、制造、营销与分销、销售与客户服务，并特别关注中国轮胎行业。项目动机、框架和来源策略见<a href="{{ '/zh/about.html' | relative_url }}">关于页面</a>。</p>
+    <p lang="en">All tire-related technical thoughts — the author's own analysis — come first, followed by weekly public-source intelligence on the global tire and rubber industry, collected with AI assistance and reviewed by a human.</p>
   </div>
 </header>
+
+<section class="post-section" aria-labelledby="essays-title">
+  <h2 id="essays-title">技术随想</h2>
+  <p>与轮胎与橡胶行业相关的全部技术随想，发表于<a href="{{ site.primary_site_url }}/">主博客</a>。</p>
+  <div class="post-list">
+    {% for essay in site.data.related_essays %}
+      <article class="post-preview">
+        {% if essay.url_zh %}
+          <h3><a href="{{ site.primary_site_url }}{{ essay.url_zh }}">{{ essay.title_zh }}</a></h3>
+          <p class="report-languages"><a lang="zh-CN" href="{{ site.primary_site_url }}{{ essay.url_zh }}">中文</a><span aria-hidden="true">|</span><a lang="en" href="{{ site.primary_site_url }}{{ essay.url_en }}">English</a></p>
+          {% if essay.description_zh %}<p>{{ essay.description_zh }}</p>{% endif %}
+        {% else %}
+          <h3 lang="en"><a href="{{ site.primary_site_url }}{{ essay.url_en }}">{{ essay.title_en }}</a></h3>
+          <p class="report-languages"><a lang="en" href="{{ site.primary_site_url }}{{ essay.url_en }}">English</a></p>
+          {% if essay.description_en %}<p lang="en">{{ essay.description_en }}</p>{% endif %}
+        {% endif %}
+        <p class="post-meta">{{ essay.date }}</p>
+      </article>
+    {% endfor %}
+  </div>
+</section>
 
 <section class="post-section" aria-labelledby="weekly-title">
   <h2 id="weekly-title">每周情报</h2>

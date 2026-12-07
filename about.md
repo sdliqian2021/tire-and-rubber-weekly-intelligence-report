@@ -21,4 +21,6 @@ As someone with a technical background, I place particular emphasis on new trend
 
 In addition, I place a special focus on the Chinese tire industry—not only because I am Chinese and my home province, Shandong, is home to hundreds of tire companies, but also because many Chinese tire companies are especially concentrated at the lower center of the curve: manufacturing. This makes China a particularly interesting case for studying whether manufacturing is truly “low value” or whether the smile curve overlooks its technical difficulty and strategic importance.
 
+The site's home page gathers all tire-related technical thoughts—my own analysis and judgment, the most important part of this site—followed by the weekly human-reviewed public-source stories. The essays themselves are published on the [main blog]({{ site.primary_site_url }}/), which collects my technical thoughts across all areas.
+
 [Browse the weekly intelligence reports]({{ site.intelligence_url }}/)

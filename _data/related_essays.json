@@ -1,0 +1,44 @@
+[
+  {
+    "date": "2026-09-26",
+    "title_zh": "不存在唯一的“轮胎模型”：从硫化设计意图到服役现实的数字轮胎架构",
+    "description_zh": "讨论“设计态轮胎模型（as-designed tire model）”与“制造态轮胎模型（as-built tire model）”时，人们很容易把它理解为两种相互竞争的建模理念。这个框架过于简单。",
+    "url_zh": "/zh/posts/02-ai-physics-based-tire-simulations.html",
+    "title_en": "There Is No Single \"Tire Model\": A Digital Tire Architecture from Cured Design Intent to In-Service Reality",
+    "url_en": "/posts/02-ai-physics-based-tire-simulations.html"
+  },
+  {
+    "date": "2026-09-01",
+    "title_zh": "中国轮胎制造升级：2021—2026 回顾与 2031 展望",
+    "description_zh": "以证据等级回顾中国轮胎制造从自动化、装备国产化到工业软件与 AI 应用的升级路径。",
+    "url_zh": "/zh/posts/china-tire-manufacturing-upgrade-2021-2026.html",
+    "title_en": "China's Tire Manufacturing Upgrade: A 2021–2026 Review and a 2031 Outlook",
+    "url_en": "/posts/china-tire-manufacturing-upgrade-2021-2026.html"
+  },
+  {
+    "date": "2026-09-01",
+    "title_zh": "Akron 与广饶：轮胎产业集群如何塑造全球竞争",
+    "description_zh": "比较 Akron 与广饶的产业集群路径，分析广饶如何把制造密度转化为技术深度、OE 能力、品牌信任和全球运营能力。",
+    "url_zh": "/zh/posts/akron-guangrao-future-tire-industry.html",
+    "title_en": "Akron and Guangrao: How Tire Industry Clusters Shape Global Competition",
+    "url_en": "/posts/akron-guangrao-future-tire-industry.html"
+  },
+  {
+    "date": "2026-07-08",
+    "title_en": "How a 5G Factory Can Help the Tire Design Process",
+    "description_en": "How connected factory data can shorten the loop between manufacturing evidence and tire design decisions.",
+    "url_en": "/posts/5g-factory-tire-design.html"
+  },
+  {
+    "date": "2026-07-08",
+    "title_en": "What Akron Tire Companies Can Learn from Guangrao",
+    "description_en": "What established tire companies can learn from speed, integration, and manufacturing intensity.",
+    "url_en": "/posts/what-akron-can-learn-from-guangrao.html"
+  },
+  {
+    "date": "2026-07-08",
+    "title_en": "What Guangrao Can Learn from Akron",
+    "description_en": "What a fast-growing tire cluster can learn from a mature innovation ecosystem.",
+    "url_en": "/posts/what-guangrao-can-learn-from-akron.html"
+  }
+]
