@@ -5,6 +5,7 @@
     "description_zh": "讨论“设计态轮胎模型（as-designed tire model）”与“制造态轮胎模型（as-built tire model）”时，人们很容易把它理解为两种相互竞争的建模理念。这个框架过于简单。",
     "url_zh": "/zh/posts/02-ai-physics-based-tire-simulations.html",
     "title_en": "There Is No Single \"Tire Model\": A Digital Tire Architecture from Cured Design Intent to In-Service Reality",
+    "description_en": "The \"as-designed tire model\" and the \"as-built tire model\" are often treated as two competing modeling philosophies. That framing is too simple.",
     "url_en": "/posts/02-ai-physics-based-tire-simulations.html"
   },
   {
@@ -13,6 +14,7 @@
     "description_zh": "以证据等级回顾中国轮胎制造从自动化、装备国产化到工业软件与 AI 应用的升级路径。",
     "url_zh": "/zh/posts/china-tire-manufacturing-upgrade-2021-2026.html",
     "title_en": "China's Tire Manufacturing Upgrade: A 2021–2026 Review and a 2031 Outlook",
+    "description_en": "An evidence-graded review of China's tire manufacturing upgrade path, from automation and equipment localization to industrial software and AI applications.",
     "url_en": "/posts/china-tire-manufacturing-upgrade-2021-2026.html"
   },
   {
@@ -21,6 +23,7 @@
     "description_zh": "比较 Akron 与广饶的产业集群路径，分析广饶如何把制造密度转化为技术深度、OE 能力、品牌信任和全球运营能力。",
     "url_zh": "/zh/posts/akron-guangrao-future-tire-industry.html",
     "title_en": "Akron and Guangrao: How Tire Industry Clusters Shape Global Competition",
+    "description_en": "Comparing the industrial-cluster paths of Akron and Guangrao, and analyzing how Guangrao converts manufacturing density into technical depth, OE capability, brand trust, and global operating capacity.",
     "url_en": "/posts/akron-guangrao-future-tire-industry.html"
   }
 ]
