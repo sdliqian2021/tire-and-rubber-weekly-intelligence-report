@@ -2,7 +2,7 @@ $ErrorActionPreference = "Stop"
 $repository = Split-Path -Parent $PSScriptRoot
 $githubPages = Split-Path -Parent $repository
 $preview = Join-Path $githubPages "sdliqian2021.github.io\tools\preview_sites.py"
-$pythonCommand = Get-Command python -CommandType Application -ErrorAction SilentlyContinue
+$pythonCommand = Get-Command python -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1
 $pythonCommand = if (
     $pythonCommand -and
     $pythonCommand.Source -notmatch "\\WindowsApps\\python(?:3)?\.exe$"

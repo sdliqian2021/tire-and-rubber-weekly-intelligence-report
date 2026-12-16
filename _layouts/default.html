@@ -27,10 +27,10 @@
         <a class="site-name" href="{{ site.primary_site_url }}{{ home_path }}">{% if page_lang == 'zh-CN' %}Qian 的博客{% else %}Qian Li's Notes{% endif %}</a>
         <nav class="site-nav" aria-label="{% if page_lang == 'zh-CN' %}主导航{% else %}Primary navigation{% endif %}">
           <a href="{{ site.primary_site_url }}{{ home_path }}#technical-essays">{% if page_lang == 'zh-CN' %}技术随想{% else %}Technical thoughts{% endif %}</a>
-          <a href="{{ site.tire_intelligence_url }}{{ home_path }}"{% if page.nav != "about" %} aria-current="page"{% endif %}>{% if page_lang == 'zh-CN' %}轮胎情报{% else %}Tire intelligence{% endif %}</a>
-          <a href="{{ site.engineering_ai_url }}{{ home_path }}">{% if page_lang == 'zh-CN' %}工程 AI{% else %}Engineering AI{% endif %}</a>
+          <a href="{{ site.tire_intelligence_url }}{{ home_path }}" aria-current="page">{% if page_lang == 'zh-CN' %}轮胎与橡胶{% else %}Tire &amp; Rubber{% endif %}</a>
+          <a href="{{ site.industrial_ai_url }}{{ home_path }}">{% if page_lang == 'zh-CN' %}工业 AI{% else %}Industrial AI{% endif %}</a>
           <a href="{% if page_lang == 'zh-CN' %}{{ site.primary_site_url }}/zh/projects.html{% else %}{{ site.primary_site_url }}/projects.html{% endif %}">{% if page_lang == 'zh-CN' %}开源项目{% else %}Open projects{% endif %}</a>
-          <a href="{% if page_lang == 'zh-CN' %}{{ '/zh/about.html' | relative_url }}{% else %}{{ '/about.html' | relative_url }}{% endif %}"{% if page.nav == "about" %} aria-current="page"{% endif %}>{% if page_lang == 'zh-CN' %}关于{% else %}About{% endif %}</a>
+          <a href="{{ site.primary_site_url }}{{ home_path }}about.html">{% if page_lang == 'zh-CN' %}关于{% else %}About{% endif %}</a>
         </nav>
       </div>
     </header>
@@ -59,10 +59,8 @@
     <footer class="site-footer">
       <div class="page-width">
         {% if page_lang == 'zh-CN' %}
-          <p class="site-scope-note"><strong>范围说明：</strong>本项目观察公开信号，因此上市、受监管以及公开传播活跃的机构会被更多收录。没有公开信号并不等于没有相关活动。</p>
           <p>© {{ site.time | date: "%Y" }} Qian Li · 技术随想与公开来源情报。</p>
         {% else %}
-          <p class="site-scope-note"><strong>Scope note:</strong> This project observes public signals, which overrepresent listed, regulated, and publicity-active organizations. Absence of a public signal does not prove inactivity.</p>
           <p>© {{ site.time | date: "%Y" }} Qian Li · Technical thoughts and public-source intelligence.</p>
         {% endif %}
       </div>

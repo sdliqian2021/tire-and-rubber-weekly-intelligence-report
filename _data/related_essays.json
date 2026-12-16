@@ -1,29 +1,57 @@
 [
   {
-    "date": "2026-09-26",
+    "id": "02",
+    "primary_domain": "tire",
+    "domains": [
+      "tire",
+      "industrial_ai"
+    ],
+    "url_en": "/tire-and-rubber-weekly-intelligence-report/notes/02-ai-physics-based-tire-simulations.html",
+    "title_en": "There Is No Single \"Tire Model\": A Digital Tire Architecture from Cured Design Intent to In-Service Reality",
+    "description_en": "Which is better, the \"as-designed tire model\" or the \"as-built tire model\"? I have been asked this question quite a few times, and I have sat through several discussions that circled around it. Every time I listened c...",
+    "legacy_en": "/posts/02-ai-physics-based-tire-simulations.html",
+    "url_zh": "/tire-and-rubber-weekly-intelligence-report/zh/notes/02-ai-physics-based-tire-simulations.html",
     "title_zh": "不存在唯一的“轮胎模型”：从硫化设计意图到服役现实的数字轮胎架构",
     "description_zh": "讨论“设计态轮胎模型（as-designed tire model）”与“制造态轮胎模型（as-built tire model）”时，人们很容易把它理解为两种相互竞争的建模理念。这个框架过于简单。",
-    "url_zh": "/zh/posts/02-ai-physics-based-tire-simulations.html",
-    "title_en": "There Is No Single \"Tire Model\": A Digital Tire Architecture from Cured Design Intent to In-Service Reality",
-    "description_en": "The \"as-designed tire model\" and the \"as-built tire model\" are often treated as two competing modeling philosophies. That framing is too simple.",
-    "url_en": "/posts/02-ai-physics-based-tire-simulations.html"
+    "legacy_zh": "/zh/posts/02-ai-physics-based-tire-simulations.html",
+    "date": "2026-09-26",
+    "label_en": "Tire & Rubber · Industrial AI",
+    "label_zh": "轮胎与橡胶 · 工业 AI"
   },
   {
-    "date": "2026-09-01",
-    "title_zh": "中国轮胎制造升级：2021—2026 回顾与 2031 展望",
-    "description_zh": "以证据等级回顾中国轮胎制造从自动化、装备国产化到工业软件与 AI 应用的升级路径。",
-    "url_zh": "/zh/posts/china-tire-manufacturing-upgrade-2021-2026.html",
+    "id": "05",
+    "primary_domain": "tire",
+    "domains": [
+      "tire"
+    ],
+    "url_en": "/tire-and-rubber-weekly-intelligence-report/notes/05-china-tire-manufacturing-upgrade-2021-2026.html",
     "title_en": "China's Tire Manufacturing Upgrade: A 2021–2026 Review and a 2031 Outlook",
     "description_en": "An evidence-graded review of China's tire manufacturing upgrade path, from automation and equipment localization to industrial software and AI applications.",
-    "url_en": "/posts/china-tire-manufacturing-upgrade-2021-2026.html"
+    "legacy_en": "/posts/china-tire-manufacturing-upgrade-2021-2026.html",
+    "url_zh": "/tire-and-rubber-weekly-intelligence-report/zh/notes/05-china-tire-manufacturing-upgrade-2021-2026.html",
+    "title_zh": "中国轮胎制造升级：2021—2026 回顾与 2031 展望",
+    "description_zh": "以证据等级回顾中国轮胎制造从自动化、装备国产化到工业软件与 AI 应用的升级路径。",
+    "legacy_zh": "/zh/posts/china-tire-manufacturing-upgrade-2021-2026.html",
+    "date": "2026-09-01",
+    "label_en": "Tire & Rubber",
+    "label_zh": "轮胎与橡胶"
   },
   {
-    "date": "2026-09-01",
-    "title_zh": "Akron 与广饶：轮胎产业集群如何塑造全球竞争",
-    "description_zh": "比较 Akron 与广饶的产业集群路径，分析广饶如何把制造密度转化为技术深度、OE 能力、品牌信任和全球运营能力。",
-    "url_zh": "/zh/posts/akron-guangrao-future-tire-industry.html",
+    "id": "04",
+    "primary_domain": "tire",
+    "domains": [
+      "tire"
+    ],
+    "url_en": "/tire-and-rubber-weekly-intelligence-report/notes/04-akron-guangrao-future-tire-industry.html",
     "title_en": "Akron and Guangrao: How Tire Industry Clusters Shape Global Competition",
     "description_en": "Comparing the industrial-cluster paths of Akron and Guangrao, and analyzing how Guangrao converts manufacturing density into technical depth, OE capability, brand trust, and global operating capacity.",
-    "url_en": "/posts/akron-guangrao-future-tire-industry.html"
+    "legacy_en": "/posts/akron-guangrao-future-tire-industry.html",
+    "url_zh": "/tire-and-rubber-weekly-intelligence-report/zh/notes/04-akron-guangrao-future-tire-industry.html",
+    "title_zh": "Akron 与广饶：轮胎产业集群如何塑造全球竞争",
+    "description_zh": "比较 Akron 与广饶的产业集群路径，分析广饶如何把制造密度转化为技术深度、OE 能力、品牌信任和全球运营能力。",
+    "legacy_zh": "/zh/posts/akron-guangrao-future-tire-industry.html",
+    "date": "2026-09-01",
+    "label_en": "Tire & Rubber",
+    "label_zh": "轮胎与橡胶"
   }
 ]

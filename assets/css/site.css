@@ -511,11 +511,6 @@ hr {
   margin-top: 0.75rem;
 }
 
-.site-footer .site-scope-note {
-  max-width: 72ch;
-  font-size: 0.85rem;
-}
-
 @media (max-width: 600px) {
   .header-inner {
     min-height: 0;
