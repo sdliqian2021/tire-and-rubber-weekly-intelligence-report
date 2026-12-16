@@ -14,9 +14,8 @@ nav: intelligence
 <header id="topic-intro" class="blog-intro">
   <h1>Tire &amp; Rubber</h1>
   <div class="intro-notes">
-    <p>My home province of Shandong has many tire manufacturers. Reading <a href="https://asiatimes.com/2025/12/how-us-manufacturing-was-gutted-with-a-smile/">an article on US manufacturing and the “smile curve”</a> made me think of the factories back home. The curve puts manufacturing at the low end of the scale for added value. Does that capture how technically demanding and strategically important tire manufacturing can be?</p>
-    <p>I pay particular attention to Chinese tire companies and follow their peers around the world, from R&amp;D and materials sourcing through manufacturing, sales, and service. I pay close attention to new materials, tire testing, smart tires, and factory automation.</p>
-    <p>For the weekly reports, I use AI to help gather material, starting with company announcements, government records, patents, and test data. I then cross-check them against media coverage.</p>
+    <p>I recently read <a href="https://asiatimes.com/2025/12/how-us-manufacturing-was-gutted-with-a-smile/">an article on US manufacturing and the “smile curve”</a> that reminded me of the many tire companies back home in Shandong.</p>
+    <p>The smile curve puts manufacturing at the bottom, with R&amp;D and marketing adding the most value at either end. But when a company focuses too heavily on R&amp;D and marketing and grows complacent about the returns they bring, it can gradually fall behind in manufacturing. By the time it notices, catching up may be all but impossible.</p>
   </div>
 </header>
 

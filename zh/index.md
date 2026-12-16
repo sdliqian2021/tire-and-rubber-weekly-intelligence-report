@@ -15,9 +15,8 @@ nav: intelligence
 <header id="topic-intro" class="blog-intro">
   <h1>轮胎与橡胶</h1>
   <div class="intro-notes">
-    <p>我的家乡山东有很多轮胎企业。读到一篇谈<a href="https://asiatimes.com/2025/12/how-us-manufacturing-was-gutted-with-a-smile/">美国制造业和“微笑曲线”的文章</a>时，我想到家乡的工厂。按这条曲线的说法，制造环节的附加值最低。放到轮胎行业里，这个说法能解释制造工艺的技术难度和重要性吗？</p>
-    <p>我尤其关注中国轮胎企业，也跟踪全球同行从研发、材料采购、制造到销售和售后服务的变化。我特别留意新材料、轮胎测试、智能轮胎和工厂自动化方面的进展。</p>
-    <p>整理周报时，我用 AI 帮忙收集资料，优先看企业公告、政府文件、专利和试验数据，再对照媒体报道。</p>
+    <p>最近读到一篇谈<a href="https://asiatimes.com/2025/12/how-us-manufacturing-was-gutted-with-a-smile/">美国制造业和“微笑曲线”的文章</a>，让我想起了老家山东的许多轮胎企业。</p>
+    <p>按“微笑曲线”的说法，制造环节的附加值最低，研发和营销则位于附加值最高的两端。可如果企业过分看重研发和营销，沉浸在这两个环节带来的高收益里，就可能在制造上逐渐落后，久而久之，积重难返。</p>
   </div>
 </header>
 
